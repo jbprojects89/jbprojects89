@@ -2,7 +2,7 @@
 
 **Assistente Financeiro (Crédito e Cobrança)**
 
-Graduado em **Gestão Empresarial** (FATEC Osasco) • **Técnico em Segurança do Trabalho** (SENAC)
+Graduado em **Gestão Empresarial** (FATEC Osasco)
 
 📍 São Paulo — SP | 🎯 Foco em **Dados, BI, Automação e Desenvolvimento Web**
 
