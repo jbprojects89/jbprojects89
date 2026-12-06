@@ -1,7 +1,6 @@
-## Olá, eu sou Jerônimo Borges 👋
+# Olá, eu sou Jerônimo Borges 👋
 
 **Assistente Financeiro (Crédito e Cobrança)**
-
 Graduado em **Gestão Empresarial** (FATEC Osasco)
 
 📍 São Paulo — SP | 🎯 Foco em **Dados, BI, Automação e Desenvolvimento Web**
@@ -9,13 +8,14 @@ Graduado em **Gestão Empresarial** (FATEC Osasco)
 ---
 
 ### 🚀 Sobre mim
-Uno experiência prática em **Finanças, Crédito e Cobrança** com tecnologia para automatizar rotinas, analisar indicadores e construir aplicações web voltadas a negócios.
+Uno experiência prática em **Finanças, Crédito e Cobrança** com tecnologia para automatizar rotinas, analisar indicadores e construir aplicações web voltadas a negócios e educação.
 
 ### 🛠️ Tecnologias e Ferramentas
 - **Dados & Automação:** Excel (VBA / Power Query), Power BI, SQL (PostgreSQL), Python, PowerShell
 - **Desenvolvimento Web:** Next.js, TypeScript, JavaScript, HTML/CSS, Supabase, Vercel, Gemini API
 
 ### 📂 Projetos em Destaque
+- **Fluentefy:** Plataforma web e mobile de aprendizado de 8 idiomas (Pré-A1 a C2) com tutor de IA 24h, 8 métodos de flashcards com repetição espaçada, vídeos de conversação e simulados de certificação (`Vercel` • `Web & Mobile` • `IA`).
 - **Profit:** Assistente financeiro integrado ao WhatsApp para leitura de comprovantes, extratos e alertas de boletos (`Next.js` • `Supabase` • `Gemini API`).
 - **Hub de Boletos & Praça de Crédito:** Sistema para análise de carteira, cálculo de atrasos e gestão de cobrança (`Next.js` • `TypeScript`).
 
