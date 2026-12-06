@@ -1,6 +1,6 @@
 ## Olá, eu sou Jerônimo Borges 👋
 
-**Assistente Financeiro (Crédito e Cobrança)** na **AutoZone Brasil**  
+**Assistente Financeiro (Crédito e Cobrança)**
 Graduado em **Gestão Empresarial** (FATEC Osasco) • **Técnico em Segurança do Trabalho** (SENAC)
 
 📍 São Paulo — SP | 🎯 Foco em **Dados, BI, Automação e Desenvolvimento Web**
